@@ -3,12 +3,15 @@
 
 
 # TestVIPER Stages and their Dependencies
-## Stage 1 - Main Branch
-TestViper will monitor the health of the components in the main branches of the repositories. Existing integration tests in testviper are executed in this stage and expected to pass.
+## Main and Feature Branches
+TestVIPER will monitor the health of the components in the main branches of the repositories. Existing integration tests in the testviper repository are executed in this stage and expected to pass.
 
-TBD: should we execute unit and component tests of VIPER components as part of the CI pipeline of TestVIPER?
+Feature development is expected to happen in feature branches of one or more components. Components that are not part of the feature development are expected to be installed from their main branch when running integration tests that include the new feature.
 
-## Stage 2 - Feature Branch
-Feature development is expected to be done in feature branches of one or more components. Components that are not part of the feature develpment are expected to be in their main branch for the integration tests that include the new feature.
+Staging - feature branches
+- Execute unit and component tests of VIPER components on pushes to feature branches 
+- Test results and reports are publised to the Allure Reports in the Staging channel.
+
+
 
 

@@ -1,31 +1,31 @@
 # GitHub Workflow Configuration
 
-## Stage 1 - Main Branch
-The GitHub workflow for stage 1 will be triggered on push and pull request events for the main branch of the repositories.
+## Stage - Main Branch
+The GitHub workflow for Stage Main will be triggered on pull request events to the main branch of the repositories.
 
 The workflow will execute the following steps:
 
 1. Set up OS matrix to run tests
 2. Set up Python versions matrix
-3. Install dependencies
-4. TBD Run VIPER unit tests
-5. TBD: Run component tests
+3. Install dependencies from components's main branches
+4. Run VIPER unit tests
+5. Run VIPER component tests
 6. Run TestVIPER integration tests
 7. Collect test results and code coverage
-8. Publish results in testspace (TBD)
+8. Publish results to Allure Report: gh-pages/main
 
-## Stage 2 - Feature Branch
-The GitHub workflow for stage 2 will be triggered on push and pull request events for the feature branch of the repositories.
+
+## Stage - Feature Branch
+
+The GitHub workflow for stage 1 will be triggered on push to feature branches and pull request events for the main branch of the repositories.
 
 The workflow will execute the following steps:
 
 1. Set up OS matrix to run tests
 2. Set up Python versions matrix
-3. Install dependencies
-4. TBD Run VIPER unit tests
-5. TBD: Run component tests
+3. Install dependencies from defined matrix
+4. Run VIPER unit tests
+5. Run VIPER component tests
 6. Run TestVIPER integration tests
 7. Collect test results and code coverage
-8. Publish results in testspace (TBD)
-
-The results will disappear (to-beconfirmed) from Testspace after branch is deleted.
+8. Publish results to Allure Report: gh-pages/staging
