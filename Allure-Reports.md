@@ -27,7 +27,7 @@ The system integrates with GitHub Actions to:
 3. Preserve and restore historical test data
 4. Generate individual Allure reports with custom styling
 5. Create a unified summary dashboard
-6. Deploy to `gh-pages-staging` branch for staging
+6. Deploy to `gh-pages` under directory main
 
 ### File Structure
 ```
@@ -85,7 +85,7 @@ Each component is configured with:
 ### GitHub Actions Workflow
 See testviper/ci/README.md for more details. The workflow is configured to:
 - Run on all branches for testing
-- Deploy to `gh-pages-testing` branch
+- Deploy to `gh-pages` branch
 - Preserve history between runs
 - Handle missing components gracefully
 
@@ -96,16 +96,9 @@ See testviper/ci/README.md for more details. The workflow is configured to:
 - **Deployment**: `gh-pages` 
 - **Destination Dir**: `main` (production environment)
 
-### Branches
-- **Source**: Any branch (for testing)
-- **Deployment**: `gh-pages` 
-- **Destination Dir**: `staging` (staging environment)
-
-
 ### Access URLs
 - **Production**: `https://casangi.github.io/testviper/main/`
-- **Staging**: `https://casangi.github.io/testviper/staging/`
-- **Individual Reports**: `https://casangi.github.io/testviper/{channel}{component_name}/`
+- **Individual Reports**: `https://casangi.github.io/testviper/main/{component_name}/`
 
 ## History Management
 
